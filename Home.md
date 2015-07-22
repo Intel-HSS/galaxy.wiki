@@ -4,5 +4,6 @@ Galaxy has been chosen as the open, web-based platform for CCC PoC (June 2015) s
  
 ## Getting Started  
 *  [1. Requirements](1. Requirements)  
-*  [Installing a Stand-alone Instance](Installing\ a\ Stand-alone\ Instance)  
-*  [Installing a Central Instance](Installing\ a\ Central\ Instance)
+*  [2. Installing a Central Instance](2. Installing\ a\ Central\ Instance)
+*  [3. Installing a Stand-alone Instance](3. Installing\ a\ Stand-alone\ Instance)  
+
