@@ -1,5 +1,5 @@
 <a name="HEAD"> </a>
-# CCC Galaxy Development 
+# CCC Galaxy Design Document
 Welcome to the galaxy wiki!
  
 ## Getting Started  
