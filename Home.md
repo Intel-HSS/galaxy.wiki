@@ -5,7 +5,12 @@ Quoting the [Galaxy](http://galaxyproject.org/) project: 'Galaxy is an open, web
 Galaxy has been chosen for CCC PoC (June 2015) since it satisfies, either partially or fully, many of the UI requirements for running workflows on the CCC. Apart from providing a UI for managing workflows, tracking history, and sharing datasets and results among users, Galaxy provides back-ends to several popular job schedulers to run compute tasks on a cluster. In CCC, Galaxy will run at the central site and provide a UI to submit workflows and compute tasks to the institutions.
 
 Extensive material is available on the [Galaxy website](https://wiki.galaxyproject.org/Learn) for learning how to use Galaxy. That website should be your first resource for information - kindly do NOT shoot off an email to the admins or the CCC mailing list without looking on the website.
- 
+
+## Central Galaxy
+To serve Galaxy in a federation environment, specific changes have been made to Galaxy. 
+### KARTHIK TO ADD DETAILS ON WHAT CHANGED
+Requirements for this central instance are in [1. Requirements](1. Requirements) and setup instructions are in [2. Installing a Central Instance](2. Installing\ a\ Central\ Instance).  
+  
 ## Adding a new tool to Galaxy
 Adding a new tool to Galaxy involves a few steps. The detailed description of the procedure is at the Galaxy ['Add tool tutorial' wiki page](https://wiki.galaxyproject.org/Admin/Tools/AddToolTutorial). A very short summary is as follows:
 
