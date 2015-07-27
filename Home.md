@@ -2,7 +2,7 @@
 # CCC Galaxy
 Quoting the [Galaxy](http://galaxyproject.org/) project: 'Galaxy is an open, web-based platform for data intensive biomedical research. Whether on the free public server or your own instance, you can perform, reproduce, and share complete analyses.'
 
-Galaxy has been chosen for CCC PoC (June 2015) since it satisfies, either partially or fully, many of the UI requirements for running workflows on the CCC. Apart from providing a UI for managing workflows, tracking history, and sharing datasets and results among users, Galaxy provides back-ends to several popular job schedulers to run compute tasks on a cluster. In CCC, Galaxy will run at the central site and provide a UI to submit workflows and compute tasks to the institutions.
+Galaxy has been chosen for this project since it satisfies, either partially or fully, many of the UI requirements for running workflows. Apart from providing a UI for managing workflows, tracking history, and sharing datasets and results among users, Galaxy provides back-ends to several popular job schedulers to run compute tasks on a cluster. In CCC, Galaxy will run at the central site and provide a UI to submit workflows and compute tasks to the institutions.
 
 Extensive material is available on the [Galaxy website](https://wiki.galaxyproject.org/Learn) for learning how to use Galaxy. That website should be your first resource for information - kindly do NOT shoot off an email to the admins or the CCC mailing list without looking on the website.
 
